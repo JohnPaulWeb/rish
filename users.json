@@ -1,0 +1,14 @@
+[
+    {
+        "username": "lebron",
+        "password": "$2y$10$fb\/iXcpB7Mh2G829nwu1jeFLlsDKSg4twfb4C6ANI0xFIacTDFcY.",
+        "firstName": "lebron",
+        "lastName": "james",
+        "email": "myrnaclemente7@gmail.com",
+        "birthday": "2006-02-20",
+        "age": "12",
+        "address": "mangaldan pangasinan",
+        "phone": "09361149262",
+        "gender": "male"
+    }
+]

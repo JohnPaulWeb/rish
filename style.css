@@ -1,0 +1,291 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+body.auth {
+    background: #f2f2f2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px 0;
+}
+
+form {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    width: 330px;
+}
+
+.form-box {
+    background: white;
+    padding: 25px 30px;
+    border-radius: 12px;
+    width: 330px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.title {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 30px;
+    font-style: bold;
+    color: black;
+}
+
+label {
+    font-size: 15px;
+    margin-top: 10px;
+    display: block;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+button {
+    width: auto;
+    padding: 12px 30px;
+    background: #28a745;
+    border: none;
+    color: white;
+    font-size: 17px;
+    border-radius: 6px;
+    cursor: pointer;
+    display: block;
+    margin: 0 auto;
+}
+
+button:hover {
+    background: #218838;
+}
+
+.message {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    max-width: 350px;
+    padding: 3px 15px;
+    border-radius: 450px;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 600;
+    animation: slideDown 0.2s ease-out;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    z-index: 9999;
+}
+
+
+.message.error {
+    color: #842029;
+    background: #f8d7da;
+    border: 1px solid #f1aeb5;
+}
+
+
+.message.success {
+    color: #0f5132;
+    background: #d1e7dd;
+    border: 1px solid #a3d5b1;
+}
+
+@keyframes slideDown {
+    from { opacity: 0; transform: translate(-50%, -10px); }
+    to { opacity: 1; transform: translate(-50%, 0); }
+}
+
+
+.signup-link {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+    color: #666;
+}
+
+.signup-link a {
+    color: #28a745;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.signup-link a:hover {
+    text-decoration: underline;
+}
+
+
+body.dashboard-page {
+    background: #f5f7fa;
+    color: #1a1a1a;
+}
+
+.top-nav {
+    background: #28a745;
+    color: #fff;
+    padding: 15px 25px;
+    font-size: 18px;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logout-btn {
+    background: #dc3545;
+    color: #fff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.logout-btn:hover {
+    background: #16c470;
+}
+
+
+.page-header {
+    padding: 30px;
+}
+
+.page-header h1 {
+    margin: 0 0 10px;
+    font-size: 36px;
+    font-weight: 700;
+}
+
+.page-header p a {
+    color: #28a745;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+    padding: 0 30px 20px;
+}
+
+.btn {
+    padding: 10px 18px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn.add {
+    background: #28a745;
+    color: #fff;
+}
+
+.btn.delete {
+    background-color: #e74c3c
+}
+
+.btn.edit {
+    background-color: #007bff;
+    color: #fff;
+}
+
+table {
+    width: 462%;
+    border-collapse: collapse;
+    background: #fff;
+}
+
+th, td {
+    padding: 14px 18px;
+    border-bottom: 1px solid #e5e5e5;
+    text-align: left;
+}
+
+th {
+    background: #f0f2f5;
+    font-size: 14px;
+    color: #555;
+    font-weight: 700;
+}
+
+tr:hover {
+    background: #f9fbff;
+}
+
+.toggle {
+    position: relative;
+    width: 45px;
+    height: 22px;
+    background: #ccc;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.toggle .circle {
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    width: 18px;
+    height: 18px;
+    background: #fff;
+    border-radius: 50%;
+    transition: .3s;
+}
+
+.toggle.on {
+    background: #d9534f;
+}
+
+.toggle.on .circle {
+    transform: translateX(23px);
+}
+
+.modal {
+    position: fixed;
+    inset: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 350px;
+    background: rgba(0,0,0,0.45);
+    z-index: 1000;
+}
+.modal.show {
+    display: flex;
+}
+.modal-content {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    width: 480px;
+    max-width: 95%;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+.modal-content h3 {
+    margin-top: 0;
+}
+.modal-row {
+    display: flex;
+    gap: 10px;
+}
+.modal-row .col {
+    flex: 1;
+}
+.btn.cancel {
+    background: #6c757d;
+}
+
